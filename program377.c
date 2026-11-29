@@ -3,9 +3,9 @@
 
 int Minimum(int Arr[], int iLength)
 {
-    int iCnt = 0, iMin = Arr[0];
+    int iCnt = 0, iMin = 0;
 
-    for(iCnt = 1; iCnt < iLength; iCnt++)
+    for(iCnt = 0; iCnt < iLength; iCnt++)
     {
         if(Arr[iCnt] < iMin)
         {
