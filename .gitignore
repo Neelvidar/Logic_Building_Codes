@@ -1,1 +1,7 @@
 Java_Script/
+target/
+*.class
+*.exe
+*.jar
+*.zip
+.idea/
