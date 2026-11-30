@@ -4,7 +4,7 @@
 //////////////////////////////////////////////////////////
 //
 //  Function Name: Display
-//  Description  : Display elements which are even & divisible by 5
+//  Description  : Display elements which are even & divisible by 5 & 3
 //  Input        : Integer
 //  Output       : Integer
 //  Date         : 29/11/2026
